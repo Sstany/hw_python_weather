@@ -43,8 +43,8 @@ def main():
     print("ПРОГРАММА ПОЛУЧЕНИЯ ДАННЫХ О ПОГОДЕ")
     print("=" * 50)
     
-    api_key = '1f5a285bb709881f08e814e93f65d8cb'
-    
+
+    api_key = input("\nВведите ваш API ключ OpenWeather: ").strip()
     if api_key:
         city = input("Введите название города: ").strip()
         if city:
